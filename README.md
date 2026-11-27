@@ -173,12 +173,12 @@ ChartDB is licensed under the [GNU Affero General Public License v3.0](LICENSE)
 ## 📊 Kod İstatistikleri
 
 <!-- ceran-loc:start -->
-> Kaynak: `ceran-loc v1.3.0` · git (.gitignore uygulandı) · 2026-08-23
+> Kaynak: `ceran-loc v1.3.0` · git (.gitignore uygulandı) · 2026-11-27
 > Hariç: ceran-loc
 
 | Dosya | Kod | Yorum | Boş | Toplam |
 |---:|---:|---:|---:|---:|
-| 610 | **298.606** | 5.065 | 12.418 | 316.089 |
+| 610 | **298.625** | 5.067 | 12.422 | 316.114 |
 
 | Uzantı | Kod | Yorum | Boş | Dosya | Pay |
 |---|---:|---:|---:|---:|---:|
@@ -186,7 +186,7 @@ ChartDB is licensed under the [GNU Affero General Public License v3.0](LICENSE)
 | `.json` | 73.752 | 0 | 3 | 16 | %24 |
 | `.tsx` | 32.231 | 429 | 2.698 | 206 | %10 |
 | `.dbml` | 6.779 | 0 | 749 | 11 | %2 |
-| `.md` | 815 | 0 | 303 | 5 | %0 |
+| `.md` | 834 | 2 | 307 | 5 | %0 |
 | `(uzantısız)` | 548 | 0 | 117 | 4 | %0 |
 | `.css` | 182 | 12 | 21 | 2 | %0 |
 | `.js` | 136 | 1 | 1 | 3 | %0 |
